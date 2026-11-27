@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About | TRC Precision LLC</title>
+  <meta name="description" content="About TRC Precision LLC, a precision machine shop in Spofford, NH.">
+  <meta property="og:title" content="About | TRC Precision LLC">
+  <meta property="og:description" content="About TRC Precision LLC, a precision machine shop in Spofford, NH.">
+  <meta property="og:image" content="https://www.trcprecisionllc.com/images/hero-5axis-fixture.jpg">
+  <link rel="icon" href="images/logo.jpg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="nav">
+    <a class="brand" href="index.html" aria-label="TRC Precision LLC home"><span class="mark"><b>TRC</b> PRECISION LLC</span><span class="tag">Your Precision Partner</span></a>
+    <button class="menu-btn" aria-label="Menu" onclick="document.getElementById('menu').classList.toggle('open')">&#9776;</button>
+    <nav>
+      <ul id="menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="about.html" class="active">About</a></li>
+        <li><a href="capabilities.html">Capabilities</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<section>
+  <div class="wrap split">
+    <img src="images/clevis-brackets.jpg" alt="Machined clevis brackets">
+    <div>
+      <h2>Who We Are</h2>
+      <p class="lead">TRC Precision LLC is built on a foundation of precision and technical excellence.</p>
+      <p>Our experience includes manufacturing complex parts for the aerospace, medical and defense industries, with skills in tight-tolerance machining, complex geometries and exotic materials.</p>
+      <p>Owner: <strong>Tim Coleman</strong></p>
+      <a class="btn" href="contact.html">Get in Touch</a>
+    </div>
+  </div>
+</section>
+<footer>
+  <div class="wrap">
+    <div><strong>TRC Precision LLC</strong><br>91 Glebe Road, Spofford, NH 03462</div>
+    <div><a href="tel:+16037219526">(603) 721-9526</a><br><a href="mailto:tacoleman1@gmail.com">tacoleman1@gmail.com</a></div>
+    <div>&copy; <span id="yr"></span> TRC Precision LLC</div>
+  </div>
+</footer>
+<script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
+</body>
+</html>
